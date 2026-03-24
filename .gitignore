@@ -1,0 +1,58 @@
+instructions.txt
+TODO.md
+
+# Logs / temp
+*.log
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Frontend leftovers
+node_modules/
+dist/
+build/
+coverage/
+
+# Environment files
+.env
+.env.*
+
+# IDE / editor files
+.idea/
+.vscode/
+.settings/
+.classpath
+.project
+*.iml
+
+# Java / Maven build output
+target/
+out/
+*.class
+*.jar
+*.war
+*.ear
+.jpackage-msi-debug/
+
+# Runtime data
+*.db
+*.sqlite
+*.sqlite3
+received_files/*
+!received_files/.gitkeep
+
+# Crypto material
+private.key
+public.key
+*.pem
+*.der
+*.p12
+*.jks
+*.keystore
+keys/*
+
+# JVM crash dumps
+hs_err_pid*
+replay_pid*
