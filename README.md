@@ -64,9 +64,7 @@ Important: fingerprint verification should happen outside this chat, for example
 - `src/main/java/p2p/chat` - application source code
 - `src/main/resources/p2p/chat` - JavaFX FXML views
 - `src/test/java/p2p/chat` - automated tests
-- `RUN.txt` - quick development run instructions
-- `TEST_RUN.txt` - manual multi-instance verification guide
-- `TEST.md` - automated test instructions
+- `TEST.md` - automated and manual verification instructions
 - `PACKAGE.md` - native packaging and installer notes
 
 ## Architecture And Class Responsibilities
@@ -91,7 +89,7 @@ This keeps the design peer-to-peer and avoids any central server.
 
 ## How To Run
 
-See `RUN.txt` for the shortest development commands.
+The project is started with Maven in development mode.
 
 Typical local launch:
 
@@ -162,7 +160,7 @@ Recommended functional check:
 6. Verify the fingerprint and mark the key as trusted.
 7. Restart the app and confirm that contacts, trust state, chat history, and transferred files are still present.
 
-More detailed manual testing steps are in `TEST_RUN.txt`.
+More detailed automated and manual verification steps are in `TEST.md`.
 
 ## User Workflow Notes
 
@@ -206,7 +204,7 @@ Automated tests cover the stable non-UI parts of the project:
 - cryptographic helper behavior in `SecurityManagerTest`
 - SQLite persistence behavior in `DatabaseManagerTest`
 
-See `TEST.md` for exact commands.
+See `TEST.md` for exact automated commands and the full manual multi-instance checklist.
 
 ## Current Limitations
 

@@ -50,9 +50,7 @@ Copy-Item $javadocPath (Join-Path $submissionDir "javadoc") -Recurse
 $optionalFiles = @(
     "pom.xml",
     "README.md",
-    "RUN.txt",
     "TEST.md",
-    "TEST_RUN.txt",
     "PACKAGE.md"
 )
 
