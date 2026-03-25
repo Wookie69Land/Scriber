@@ -21,9 +21,10 @@ public class P2PClient {
      * Connects to a peer and sends a single text message.
      * The connection is closed immediately after the message is sent.
      *
-     * @param host    The IP address of the peer to connect to.
-     * @param port    The port number the peer is listening on.
-     * @param text    The String to send.
+      * @param contact      The peer that should receive the message.
+      * @param text         The text content to send.
+      * @param localKeyPair The sender key pair used to identify and encrypt for the session.
+      * @param localPort    The sender's listening port advertised to the receiver.
      * @return true if the message was sent successfully, false otherwise.
      */
     public static boolean sendText(Contact contact, String text, KeyPair localKeyPair, int localPort) {
@@ -51,9 +52,10 @@ public class P2PClient {
      * Connects to a peer and sends a file.
      * It first sends a message with file info, then sends the raw file data.
      *
-     * @param host     The IP address of the peer to connect to.
-     * @param port     The port number the peer is listening on.
-     * @param filePath The path to the file to send.
+      * @param contact      The peer that should receive the file.
+      * @param filePath     The path to the file to send.
+      * @param localKeyPair The sender key pair used to identify and encrypt for the session.
+      * @param localPort    The sender's listening port advertised to the receiver.
      * @return true if the file was sent successfully, false otherwise.
      */
     public static boolean sendFile(Contact contact, String filePath, KeyPair localKeyPair, int localPort) {

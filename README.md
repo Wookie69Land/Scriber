@@ -2,6 +2,10 @@
 
 SafeP2P is a desktop peer-to-peer communicator written in Java and JavaFX. It supports encrypted text messaging, encrypted file transfer, contact persistence, trust verification based on public-key fingerprints, and invitation-based onboarding without a central server.
 
+## Repository
+
+- GitHub: https://github.com/Wookie69Land/Scriber
+
 ## Project Scope
 
 The application was built as an object-oriented programming project with these goals:
